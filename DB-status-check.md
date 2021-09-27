@@ -9,9 +9,9 @@ Start status check ...
     $conn = new PDO( "mysql:host=localhost;dbname=$username", $username, $password );
     // set the PDO error mode to exception
     $conn->setAttribute( PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION );
-    echo "Connected successfully";
+    echo "<b style='color:green'>Connected successfully</b>";
   } catch ( PDOException $e ) {
-    echo "Connection failed: " . $e->getMessage();
+    echo "<b style='color:green'>Connection failed: " . $e->getMessage() . "</b>";
   }
   $conn = null;
 ?>
