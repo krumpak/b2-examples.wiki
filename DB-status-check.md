@@ -1,3 +1,4 @@
+```
 Start status check ...
 <?php
   $username   = "udelezenecXX";
@@ -13,4 +14,4 @@ Start status check ...
     echo "Connection failed: " . $e->getMessage();
   }
   $conn = null;
-?>
+?>```
