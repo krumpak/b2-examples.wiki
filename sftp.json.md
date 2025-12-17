@@ -1,9 +1,9 @@
 ```
 {
   "name": "<IME>",
-  "host": "<GOSTITELJ>",
+  "host": "ucenje.azi.si",
   "protocol": "ftp",
-  "port": 21,
+  "port": 10021,
   "username": "<UPORABNISKO_IME>",
   "password": "<GESLO>",
   "remotePath": "/",
