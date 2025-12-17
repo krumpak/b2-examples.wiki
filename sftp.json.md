@@ -6,7 +6,7 @@
   "port": 21,
   "username": "<UPORABNISKO_IME>",
   "password": "<GESLO>",
-  "remotePath": "/htdocs/",
+  "remotePath": "/",
   "uploadOnSave": true,
   "useTempFile": false,
   "openSsh": false,
